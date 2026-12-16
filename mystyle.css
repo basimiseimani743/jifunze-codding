@@ -1,0 +1,25 @@
+h1 {
+    text-aligh: center;
+    color: rgb(4, 8, 241);
+}
+
+#h12 {
+    text-align: center;
+    color: blue;
+}
+
+.class {
+    text-align: center;
+    color: red;
+}
+
+* {
+    text-align: center;
+    color: red
+}
+
+h2,
+h1 p {
+    text-align: center;
+    color: rgb(55, 9, 129);
+}
