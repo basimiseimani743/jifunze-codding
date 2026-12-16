@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">SQL database logo</title>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#eaf0e5"/>
+  <ellipse cx="64" cy="35" rx="34" ry="13" fill="#245c45"/>
+  <path d="M30 35v42c0 7 15 13 34 13s34-6 34-13V35" fill="#35765a"/>
+  <path d="M30 55c0 7 15 13 34 13s34-6 34-13M30 76c0 7 15 13 34 13s34-6 34-13" fill="none" stroke="#d7ed70" stroke-width="4"/>
+  <ellipse cx="64" cy="35" rx="34" ry="13" fill="none" stroke="#d7ed70" stroke-width="4"/>
+  <text x="64" y="112" fill="#193e31" font-family="Arial, sans-serif" font-size="19" font-weight="800" text-anchor="middle">SQL</text>
+</svg>
